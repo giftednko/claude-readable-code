@@ -1,0 +1,17 @@
+{
+  "description": "Points out new lines that are too dense to read",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "timeout": 10,
+            "command": "script=\"${CLAUDE_PLUGIN_ROOT}/skills/readable-code/scripts/check_layout.py\"; python \"$script\" --hook || python3 \"$script\" --hook"
+          }
+        ]
+      }
+    ]
+  }
+}

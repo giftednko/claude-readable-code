@@ -1,0 +1,16 @@
+{
+  "name": "giftednko",
+  "description": "Readable code and tidy projects for Claude Code",
+  "owner": {
+    "name": "giftednko"
+  },
+  "plugins": [
+    {
+      "name": "readable-code",
+      "source": "./",
+      "description": "Makes Claude write code people can read and keep projects tidy. Checks the layout of every edit in 52 languages.",
+      "category": "code-quality",
+      "keywords": ["readable-code", "clean-code", "code-style", "code-quality"]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "readable-code",
+  "version": "1.0.0",
+  "description": "Makes Claude write code people can read (spaced, one idea per line, clear names) and keep projects tidy. Checks the layout of every edit in 52 languages.",
+  "author": {
+    "name": "giftednko",
+    "url": "https://github.com/giftednko"
+  },
+  "homepage": "https://github.com/giftednko/claude-readable-code",
+  "repository": "https://github.com/giftednko/claude-readable-code",
+  "license": "MIT",
+  "keywords": ["readable-code", "clean-code", "code-style", "code-quality", "formatting", "tidy"]
+}
