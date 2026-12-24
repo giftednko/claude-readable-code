@@ -77,8 +77,7 @@ Before writing code or creating files, load the skill `readable-code`, unless it
 Your project comes first: its formatter, linter and conventions win over these rules. Claude spaces
 out the code it adds and leaves the lines you did not ask about as they are.
 
-The whole skill costs about 1,250 tokens, once per session. The check costs nothing while the code
-is fine.
+Loading the skill costs about 1,250 tokens. The check costs nothing while the code is fine.
 
 ## The layout check
 
@@ -111,7 +110,9 @@ python skills/readable-code/scripts/check_layout.py src/*.py
 | Blocks squeezed on purpose into one line | 1,060 of 1,062 found; the other two are data tables |
 | Python answers compared with Python's own parser, on 940 files | 132 right, 4 missed, no false alarms |
 
-It judges layout only. Good names and small functions depend on the rules Claude follows.
+These were measured before the first release, on code from public and private projects, so the
+scripts for it are not in this repository. The check judges layout only: good names and small
+functions depend on the rules Claude follows.
 
 ### Supported languages
 

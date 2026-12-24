@@ -37,8 +37,8 @@ not asked to touch as they are.
 ## Code
 
 - Blank line between the steps of a function (2 to 8 lines each), after guard clauses and
-  around multi-line blocks, never at random. Keep together what belongs together, such as a variable and the
-  `if` that tests it.
+  around multi-line blocks, never at random. Keep together what belongs together, such as a
+  variable and the `if` that tests it.
 - One statement per line, `if` and loop bodies on their own line, about 100 characters at
   most. When a call does not fit, give each argument its own line.
 - One job per function, about 40 lines at most. A heading like `# labels` inside a function
